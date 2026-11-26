@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HearthLedger — Household Budget</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#/">
+    <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3 29 14h-3v14h-7v-8h-6v8H6V14H3z" fill="currentColor"/></svg>
+    <span>HearthLedger</span>
+  </a>
+  <p class="household-line">The Hartley household · November 2026</p>
+  <nav class="main-nav" aria-label="Budget sections">
+    <a href="#/" data-nav="dashboard">Dashboard</a>
+    <a href="#/budget" data-nav="budget">Budget planner</a>
+    <a href="#/transactions" data-nav="transactions">Transactions</a>
+    <a href="#/bills" data-nav="bills">Bills &amp; goals</a>
+  </nav>
+</header>
+<main id="view" class="view"></main>
+<footer class="foot">
+  <p>HearthLedger keeps one household month in view: what came in, where it went, what is still owed, and what is being saved for. Figures shown are a sample month you can edit in place.</p>
+</footer>
+<script type="module" src="main.js"></script>
+</body>
+</html>
